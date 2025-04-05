@@ -3,9 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../PM1-NSando21/styles/reset.css"> <!-- Cambia la ruta según la estructura de tu proyecto -->
+    <link rel="stylesheet" href="../PM1-NSando21/styles/style.css"> <!-- Cambia la ruta según la estructura de tu proyecto -->
     <title>Document</title>
 </head>
 <body>
-    <h1>Proyecto M1</h1>
+    <header>
+
+    </header>
+    <main>
+        <section class = "QuienSoy">
+
+            <h1> Quien Soy </h1>
+            <p> Mi nombre es Nicolás Sando y soy estudiante de la carrera de Desarrollo Web Full Stack en Henry. </p>
+            <p> Me gusta aprender nuevas tecnologías y mejorar mis habilidades en programación. </p>
+            <p> Actualmente estoy aprendiendo sobre desarrollo web y tengo experiencia en HTML, CSS y JavaScript. </p>
+            <p> Me apasiona la tecnología y estoy emocionado por seguir creciendo en este campo. </p>
+
+        </section>
+
+        <section class = "Mis tecnologias">
+            <h2> Mis Tecnologías favoritas </h2>
+            <div class = "tech-cards">
+                <div class = "card">
+                    <h3> HTML </h3>
+                    <p> HTML es el lenguaje de marcado utilizado para estructurar el contenido en la web. </p>
+                </div>
+                <div class = "card">
+                    <h3> CSS </h3>
+                    <p> CSS es el lenguaje utilizado para dar estilo y diseño a las páginas web. </p>
+                </div>
+                <div class = "card">
+                    <h3> JavaScript </h3>
+                    <p> JavaScript es un lenguaje de programación que permite crear interactividad en las páginas web. </p>
+                </div>
+            </div>
+        </section>
+
+        <section class = "Mis actividades">
+            <h2> Mis Actividades </h2>
+
+            <form id = "formularioActividad" action = "">
+                
+                <label for="tituloActividad">Titulo de la actividad</label>
+                <input type="text" id="tituloActividad" placeholder="Titulo de la actividad">
+                
+                <label for="descripcionActividad">Descripcion de la actividad</label>
+                <input type="text" id="descripcionActividad" placeholder="Descripcion de la actividad">
+                
+                <label for="urlActividad">URL de la actividad</label>
+                <input type="url" id="urlActividad" placeholder="URL de la actividad">
+            
+                <button type="submit">Agregar Actividad</button>
+
+            </form>
+
+            <div id="actividadesList">
+                <div class="actividadesCards">
+                    
+                </div>
+            </div>
+
+
+        </section>
+    </main>
 </body>
 </html>
