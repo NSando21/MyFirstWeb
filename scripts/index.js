@@ -15,7 +15,7 @@ class Repository {
     }
 
      createActivity(titulo,descripcion,URLimg){
-        const id = String(this.counter).padStart(3, '0'); // Generar ID con ceros a la izquierda
+           // Generar ID con ceros a la izquierda
         const actividad = new Activity(id,titulo,descripcion,URLimg);
         this.activities.push(actividad);
         this.counter++;
